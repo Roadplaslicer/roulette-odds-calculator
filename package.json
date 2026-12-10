@@ -1,0 +1,22 @@
+{
+  "name": "roulette-odds-calculator",
+  "version": "1.0.0",
+  "description": "Roulette odds calculator: probability, payout and expected value for any combination of bets on one spin.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/roulette.ts",
+      "default": "./dist/roulette.js"
+    }
+  },
+  "files": ["src", "dist"],
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "build": "node tools/build.mjs",
+    "example": "node examples/combos.ts",
+    "start": "python3 -m http.server 8000"
+  },
+  "engines": { "node": ">=22.18" },
+  "keywords": ["roulette", "odds", "probability", "expected-value", "house-edge", "typescript"],
+  "license": "MIT"
+}
